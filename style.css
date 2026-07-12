@@ -1,0 +1,286 @@
+*{
+    outline: 1px solid rgb(0, 255, 0);
+}
+
+body{
+    overflow: hidden;
+    margin:0;
+    padding: 0;
+    touch-action: none;
+}
+
+#Juego{
+    position: relative;
+    background-color: red;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+    margin:0;
+    padding: 0;
+    touch-action: none;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+}
+
+html {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-image: url(imagenes/fondoback.jpeg);
+}
+
+#Jugador{
+    position: absolute;
+    width: 220px;
+    height: 325px;
+    background-image: url(imagenes/jugador.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    bottom: 5.1vh;
+}
+
+#Comida{
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background-image: url(imagenes/comida1.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    left: 100px;
+}
+
+#Comida2{
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background-image: url(imagenes/comida2.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    left: 250px;
+}
+
+#Comida3{
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background-image: url(imagenes/comida3.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    left: 400px;
+}
+
+#Comida4{
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background-image: url(imagenes/comida4.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    left: 650px;
+}
+
+#Comida5{
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background-image: url(imagenes/comida5.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    left: 800px;
+}
+
+#Bomba{
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background-image: url(imagenes/bomba.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 2px;
+    display: none;
+}
+
+#Iman{
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background-image: url(imagenes/iman.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 2px;
+    display: none;    
+}
+
+#DoblePuntos{
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background-image: url(imagenes/multiplicador.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 2px;
+    display: none;
+    transform: rotate(270deg);    
+}
+
+#Corazon{
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background-image: url(imagenes/vidaextra.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 2px;
+    display: none;   
+}
+
+#Congelacion{
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background-image: url(imagenes/congelar.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 2px;
+    display: none;     
+}
+
+#Puntos {
+    background-color: black;
+    border:5px solid white;
+    width: 400px;
+    height: 180px;
+    top: 25px;
+    position: absolute;
+    text-align: start;
+    justify-content: start;
+    align-items: center;
+    display: flex;
+    padding-left: 20px;
+    z-index: 5;
+}
+
+#Puntaje{
+    font-size: 75px;
+    color: white;
+
+}
+
+#Vidas{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 325px;
+    height: 110px;
+    display: flex;
+    gap:25px;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+    z-index: 5;
+}
+
+.Vida{
+    background-image: url(imagenes/vida.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 90px;
+    height: 90px;
+}
+
+#MensajeMuerte {
+    background-color: #6e452e;
+    width: 850px;
+    height: 700px;
+    display: none;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    font-size: 45px;
+    padding-top:0 ;
+    z-index: 5;
+}
+
+#TextDeath {
+    margin: 5px;
+    color:#ff8d2f;
+}
+
+#TextDeath2 {
+    margin:5px;
+    color:#ff8d2f;
+}
+
+#Botones {
+    width: 100%;
+    height: 200px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    gap: 165px;
+}
+
+#Reiniciar {
+    width: 250px;
+    height: 150px;
+    border-radius: 15px;
+    background-color: #ffae00;
+    transition: 0.1s;
+    cursor: pointer;
+    border: none;
+    font-size: 60px;
+    box-shadow: 0 10px 0 #946500;
+}
+
+#Reiniciar:hover {
+    background-color: #9b6a00;
+    box-shadow: 0 10px 0 #5c3f00;
+}
+
+#Reiniciar:active {
+    background-color: #ffc240;
+    transform: translateY(10px);
+    box-shadow: 0 0 0 0 #000000;
+}
+
+#Menu {
+    width: 250px;
+    height: 150px;
+    border-radius: 15px;
+    background-color: #ffae00;
+    transition: 0.1s;
+    cursor: pointer;
+    border: none;
+    font-size: 60px;
+    box-shadow: 0 10px 0 #946500;
+}
+
+#Menu:hover {
+    background-color: #9b6a00;
+    box-shadow: 0 10px 0 #5c3f00;
+}
+
+#Menu:active {
+    background-color: #ffc240;
+    transform: translateY(10px);
+    box-shadow: 0 0 0 0 #000000
+}
